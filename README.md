@@ -2,35 +2,37 @@
 
 # 🎲 KuraGo
 
-**Şansın premium hali.** Zar, şans çarkı, yazı tura, rastgele sayı ve takım kurma tek uygulamada.
+**The premium side of luck.** Dice, spin wheel, coin flip, random numbers and team maker in a single app.
 
-### [▶️ Hemen Dene](https://kurago.vercel.app)
+### [▶️ Try it now](https://kurago.vercel.app)
 
-<img src="docs/ekran.png" alt="KuraGo zar ekranı" width="320">
+<img src="docs/ekran.png" alt="KuraGo dice screen" width="320">
 
 </div>
 
-## ✨ Özellikler
+> **Note:** The app interface is currently in Turkish.
 
-| Araç | Ne yapar? |
+## ✨ Features
+
+| Tool | What it does |
 |---|---|
-| 🎲 **Zar** | 1–12 zar, 2–20 yüz, bonus puan ve otomatik toplam |
-| 🎡 **Şans Çarkı** | 2–24 seçenek, istersen kazananı listeden çıkarır |
-| 🪙 **Yazı Tura** | Animasyonlu para atışı |
-| 🔢 **Rastgele Sayı** | Aralık seç, tek seferde 1–20 sayı çek (tekrarsız seçeneği var) |
-| 👥 **Takım Kur** | 2–6 takım oluştur ya da rastgele sıra belirle |
-| ➕ **Daha Fazla** | Zamanlayıcı, Taş-Kağıt-Makas, zar oyunu ve soru küresi |
+| 🎲 **Dice** | 1–12 dice with 2–20 sides, bonus points and automatic totals |
+| 🎡 **Spin Wheel** | 2–24 options, with the option to remove the winner from the list |
+| 🪙 **Coin Flip** | Animated coin toss |
+| 🔢 **Random Number** | Pick a range and draw 1–20 numbers at once (with a no-repeat option) |
+| 👥 **Team Maker** | Create 2–6 teams or generate a random order |
+| ➕ **More** | Timer, Rock-Paper-Scissors, a dice game and a question ball |
 
-### 🔒 Gizli Mod
-Zar, çark, yazı tura, sayı ve takım sonuçları sen **Göster** tuşuna basana kadar gizli kalır. Çekilişlerde heyecanı artırmak için birebir.
+### 🔒 Secret Mode
+Dice, wheel, coin, number and team results stay hidden until you press the reveal button (**Göster**). Great for adding suspense to draws.
 
-### 🎨 Kişiselleştirme
-Masa, zar ve para stilleri, ses ayarları, titreşim, sol el düzeni, büyük yazı, renk körlüğü dostu çark renkleri ve azaltılmış hareket seçeneği.
+### 🎨 Customization
+Table, dice and coin styles, sound settings, vibration, left-handed layout, large text, colorblind-friendly wheel colors and reduced motion.
 
-## 🚀 Çalıştırma
+## 🚀 Getting Started
 
-Kurulum gerekmez. `index.html` dosyasını tarayıcıda açman yeterli.
+No installation needed. Just open `index.html` in your browser.
 
-## 🛠️ Teknoloji
+## 🛠️ Built With
 
-Tek dosyada HTML, CSS ve JavaScript. Yazı tipleri Google Fonts'tan gelir.
+HTML, CSS and JavaScript in a single file. Fonts are loaded from Google Fonts.
